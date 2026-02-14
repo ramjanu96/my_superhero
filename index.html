@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Super Hero</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1d2671, #c33764);
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+        }
+
+        .main h1 {
+            color: white;
+        }
+
+        .main {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .card {
+            width: 400px;
+            background: white;
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            text-align: center;
+            padding: 20px;
+        }
+
+         .card:hover {
+            transform: scale(1.02);
+        }
+
+        h2 {
+            color: #b30000;
+            text-decoration: underline;
+        }
+
+        .hero-img {
+            width: 200px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #b30000;
+            margin: 20px 0;
+        }
+
+        .details {
+            text-align: left;
+        }
+
+        .details p {
+            margin: 6px 0;
+        }
+
+        .info {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 25px;
+            width: 1000px;
+            margin-top: 20px;
+        }
+
+        .info-box {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            color: white;
+        }
+
+        .info-box h2 {
+            margin-top: 0;
+            text-decoration: underline;
+        }
+
+        .info-box p {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            line-height: 22px;
+        }
+
+         .info-box:hover {
+            transform: scale(1.02);
+        }
+
+        .icon {
+            width: 100px;
+            height: 100px;
+            margin-top: 3px;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+<div class="main">
+
+    <h1>MY SUPER HERO</h1>
+
+    <div class="card">
+        <h2>Adolf Hitler</h2>
+
+        <img src="images/hitler.jpg" alt="Adolf Hitler" class="hero-img">
+
+        <div class="details">
+            <p><b>Name:</b> Adolf Hitler</p>
+            <p><b>Born:</b> 20 April 1889</p>
+            <p><b>Country:</b> Germany</p>
+            <p><b>Role:</b> Leader of Nazi Party</p>
+            <p><b>Known For:</b> World War II</p>
+        </div>
+    </div>
+
+    <div class="info">
+
+    <div class="info-box">
+        <h2>Early Life</h2>
+        <p>
+            <img src="images/photo1.jpeg" class="icon">
+            Adolf Hitler was born on April 20, 1889, in Austria and later moved to Vienna.
+        </p>
+    </div>
+
+    <div class="info-box">
+        <h2>Rise to Power</h2>
+        <p>
+            <img src="images/photo2.jpeg" class="icon">
+            Hitler joined the German Workers’ Party in 1919 and later became Nazi leader.
+        </p>
+    </div>
+
+    <div class="info-box">
+        <h2>Nazi Rule</h2>
+        <p>
+            <img src="images/photo3.jpeg" class="icon">
+            Germany became a totalitarian state under his leadership.
+        </p>
+    </div>
+
+    <div class="info-box">
+        <h2>World War II</h2>
+        <p>
+            <img src="images/photo4.jpeg" class="icon">
+            In 1939, Germany invaded Poland starting WWII.
+        </p>
+    </div>
+
+    <div class="info-box">
+        <h2>The Holocaust</h2>
+        <p>
+            <img src="images/photo5.jpeg" class="icon">
+            Millions of innocent people were killed under Nazi regime.
+        </p>
+    </div>
+
+    <div class="info-box">
+        <h2>Death & Impact</h2>
+        <p>
+            <img src="images/photo6.jpeg" class="icon">
+            Hitler died in 1945 as Allied forces captured Berlin.
+        </p>
+    </div>
+
+</div>
+
+
+</div>
+
+</body>
+</html>
